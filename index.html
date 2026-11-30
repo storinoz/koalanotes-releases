@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b16">
+  <meta name="description" content="Conheça e baixe o KoalaNotes para Android. Organize notas e tarefas em conjuntos coloridos e acompanhe tudo no widget da tela inicial.">
+  <title>KoalaNotes — Download para Android</title>
+  <link rel="icon" href="koalanotes.png" type="image/png">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="downloads.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="brand" href="./" aria-label="KoalaNotes — início">
+        <img src="koalanotes.png" width="40" height="40" alt="">
+        <span>KoalaNotes</span>
+      </a>
+      <div class="header-actions">
+        <a class="repository" href="https://github.com/storinoz/KoalaNotes-Releases" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M14 4l-4 16"/></svg>
+          Repositório <span aria-hidden="true">↗</span>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema claro">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg>
+          <span id="theme-label">Claro</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span> NOTAS E TAREFAS NO ANDROID</p>
+          <h1 id="headline">Suas notas.<br>Cada coisa no<br><em>seu lugar.</em></h1>
+          <p class="description">Organize tarefas e ideias em conjuntos coloridos. Marque o que concluiu e acompanhe suas notas também no widget da tela inicial.</p>
+          <div class="connections" aria-label="Recursos do aplicativo">
+            <span>Android</span><span>Widget</span><span>Claro e escuro</span>
+          </div>
+          <div class="download-area">
+            <div class="download-heading">
+              <h2>Baixe e comece a anotar</h2>
+              <span class="version" id="active-version" aria-live="polite">Consultando versão…</span>
+            </div>
+            <a class="download" id="android-download" href="https://github.com/storinoz/KoalaNotes-Releases/releases/latest" aria-disabled="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m6.7 5-2-3 .9-.6L7.7 4a10 10 0 0 1 8.6 0l2.1-2.6.9.6-2 3A8.9 8.9 0 0 1 22 12H2a8.9 8.9 0 0 1 4.7-7M7.5 7A1 1 0 1 0 7.5 9a1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2M4 13h16v6a2 2 0 0 1-2 2h-1v2h-2v-2H9v2H7v-2H6a2 2 0 0 1-2-2z"/></svg>
+              <span><strong id="download-label">Baixar KoalaNotes</strong><small id="android-info">Android 8.0 ou superior · APK</small></span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg>
+            </a>
+            <p class="download-note" id="download-status" role="status">Consultando o download da versão atual…</p>
+            <button class="retry" id="retry" type="button" hidden>Tentar novamente</button>
+            <noscript><p><a href="https://github.com/storinoz/KoalaNotes-Releases/releases/latest">Baixe a versão atual nas releases do GitHub.</a></p></noscript>
+            <p class="install-note">Já usa o aplicativo? Instale sobre a versão atual para manter suas notas. Depois, busque as próximas versões em <strong>Configurações → Buscar atualização</strong>.</p>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit" aria-hidden="true"></div>
+          <img class="mascot" src="koalanotes.png" width="460" height="460" alt="Logo do KoalaNotes com um coala cinza e Post-its amarelo, verde, azul e lilás sobre fundo preto" fetchpriority="high">
+          <p class="art-caption">Ideias, tarefas e lembretes.<br><strong>Organize por nome e cor.</strong></p>
+        </div>
+      </section>
+
+      <section class="getting-started" aria-labelledby="getting-started-title">
+        <div><p class="eyebrow">DO SEU JEITO</p><h2 id="getting-started-title">Comece com <br>um conjunto de notas.</h2></div>
+        <ol>
+          <li><span class="step" aria-hidden="true">01</span><div><h3>Escolha um nome e uma cor</h3><p>Separe tarefas, ideias ou próximas compras em conjuntos.</p></div></li>
+          <li><span class="step" aria-hidden="true">02</span><div><h3>Anote e marque o que fez</h3><p>Edite e organize os itens. O histórico permite recuperar notas excluídas.</p></div></li>
+          <li><span class="step" aria-hidden="true">03</span><div><h3>Acompanhe pelo widget</h3><p>Veja suas notas na tela inicial e toque para abrir o aplicativo.</p></div></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>KoalaNotes <span aria-hidden="true">·</span> Um lugar para lembrar.</p>
+      <nav aria-label="Links do projeto">
+        <a href="https://github.com/storinoz/KoalaNotes-Releases/releases">Todas as versões</a>
+        <a href="https://github.com/storinoz/KoalaNotes-Releases" target="_blank" rel="noopener noreferrer">Repositório no GitHub ↗</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

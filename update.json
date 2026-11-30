@@ -1,0 +1,9 @@
+{
+  "applicationId": "br.com.koalanotes",
+  "versionCode": 12,
+  "versionName": "0.11.0",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/storinoz/KoalaNotes-Releases/releases/download/v0.11.0/KoalaNotes-0.11.0.apk",
+  "sha256": "4576ecb2635e41d5edace792388724a65c84ba5d7c67f54a45989d3cd2e3b115",
+  "size": 8650368
+}

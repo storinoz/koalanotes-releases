@@ -1,6 +1,6 @@
 # KoalaNotes para Android
 
-[Conheça o aplicativo e baixe a última versão](https://storinoz.github.io/KoalaNotes-Releases/)
+[Conheça o aplicativo e baixe a última versão](https://storinoz.github.io/koalanotes-releases/)
 
 Anotações pessoais e tarefas organizadas em conjuntos coloridos, com widget para a tela inicial.
 
